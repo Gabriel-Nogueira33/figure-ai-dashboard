@@ -202,8 +202,8 @@
 
       <!-- Hero Banner -->
       <div id="heroBanner" class="fig-card p-6 sm:p-8 relative overflow-hidden flex items-end">
-        <video class="absolute inset-0 w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata" src="https://videos.ctfassets.net/qx5k8y1u9drj/4xz0lVTGGJN7Jrih05v6gY/537bdcb07de3a28e4116d78b48b96415/Thumbnail_Video__3_.mp4"></video>
-        <div class="absolute inset-0" style="background: linear-gradient(180deg, rgba(5,20,18,0.55) 0%, rgba(5,20,18,0.35) 45%, rgba(5,20,18,0.78) 100%);"></div>
+        <video class="absolute inset-0 w-full h-full object-cover pointer-events-none" style="filter: saturate(0.6) brightness(0.82) contrast(1.03);" autoplay muted loop playsinline preload="metadata" src="https://videos.ctfassets.net/qx5k8y1u9drj/4xz0lVTGGJN7Jrih05v6gY/537bdcb07de3a28e4116d78b48b96415/Thumbnail_Video__3_.mp4"></video>
+        <div class="absolute inset-0" style="background: linear-gradient(180deg, rgba(10,10,12,0.50) 0%, rgba(10,10,12,0.32) 45%, rgba(10,10,12,0.72) 100%);"></div>
         <div class="relative z-10 w-full flex flex-col lg:flex-row lg:items-end justify-between gap-6">
           <div class="space-y-3 max-w-2xl">
             <div class="inline-flex items-center gap-2 text-xs mono uppercase tracking-tech fig-text">
@@ -240,8 +240,8 @@
         </div>
         <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3">
           <div class="fig-card p-4 space-y-1">
-            <div class="text-[11px] uppercase tracking-wider fig-muted">Colaboradores</div>
-            <div class="text-2xl font-bold font-display fig-text">44.000+</div>             <div class="text-xs fig-muted">Ativos por semana no app</div>
+            <div class="text-[11px] uppercase tracking-wider fig-muted">Downloads do app</div>
+            <div id="idx-downloads" class="text-2xl font-bold font-display fig-text">1M</div>             <div class="text-xs fig-muted">Downloads do aplicativo Index</div>
           </div>
           <div class="fig-card p-4 space-y-1">
             <div class="text-[11px] uppercase tracking-wider fig-muted">Alcance Global</div>
@@ -857,6 +857,7 @@
         const d = await r.json();
         const set = (id, v) => { const el = document.getElementById(id); if (el && v !== undefined && v !== null && v !== '') el.textContent = v; };
         set('idx-countries', d.countries);
+        set('idx-downloads', d.downloads);
         if (d.videos) set('idx-videos', String(d.videos).replace('.', ','));
         const m = d.paid && String(d.paid).match(/\$?([\d.]+)\s*M/i);
         if (m) {
