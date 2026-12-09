@@ -1,6 +1,6 @@
 # Figure AI × Gabriel Nogueira — Dashboard Helix Data Creator
 
-Dashboard interativo sobre a operação da Figure AI, criado por Gabriel Nogueira para o processo seletivo de **Operador de Dados (Helix Data Creator)** via Manpower — entrevista com os gestores em 09/12/2026.
+Dashboard interativo sobre a operação da Figure AI (Helix Data Creator), com dados oficiais do site figure.ai e atualização ao vivo dos contadores da plataforma Index.
 
 **Demo ao vivo:** https://figure-ai-gabriel-nogueira.vercel.app/
 
@@ -8,13 +8,13 @@ Dashboard interativo sobre a operação da Figure AI, criado por Gabriel Nogueir
 
 - **Index ao vivo** — contadores reais da plataforma Index (vídeos, países, valores pagos), lidos do site oficial `figure.ai/index-app` e atualizados de hora em hora.
 - **Robôs & Helix** — evolução Figure 01 → Figure 03, Helix e Helix 02, e a fábrica BotQ.
-- **Plano & Perfil** — por que eu me encaixo na vaga: experiência com vistoria e protocolo em seguradoras (Évora), moto própria, turno da manhã e disponibilidade imediata.
+- **Plano & Perfil** — perfil profissional e princípios de trabalho para a coleta de dados.
 - **Por que eu mereço?** — cases e princípios de trabalho para a coleta de dados.
 - **Na imprensa** — o que TIME, Forbes, Reuters e Bloomberg dizem sobre a Figure.
 
 ## Fontes dos dados
 
-Todos os números e fatos são do site oficial **figure.ai** — com uma única exceção, a seção de imprensa, claramente marcada como fonte externa. Pesquisa completa em `research_notes/figure-ai-official-site-facts-20261209-1750` (não incluída neste repositório).
+Todos os números e fatos são do site oficial **figure.ai** — com uma única exceção, a seção de imprensa, claramente marcada como fonte externa.
 
 ## Como funciona a atualização ao vivo
 
@@ -37,7 +37,7 @@ figure-ai-dashboard/
 
 ## Aviso
 
-Projeto **não oficial**, feito para fins de estudo e processo seletivo. Sem afiliação com a Figure AI.
+Projeto **não oficial**, feito para fins de estudo. Sem afiliação com a Figure AI.
 
 ## Autor
 
