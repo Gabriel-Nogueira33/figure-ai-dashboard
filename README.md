@@ -1,3 +1,5 @@
+![Figure AI × Gabriel Nogueira — Dashboard Helix Data Creator](cover-figure-ai.jpg)
+
 # Figure AI × Gabriel Nogueira — Dashboard Helix Data Creator
 
 Dashboard interativo sobre a operação da Figure AI (Helix Data Creator), com dados oficiais do site figure.ai e atualização ao vivo dos contadores da plataforma Index.
