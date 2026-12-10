@@ -122,6 +122,7 @@
     .fig-table td.num, .fig-table th.num { text-align: right; font-variant-numeric: tabular-nums; }
     .chart-bar { height: 10px; border-radius: 999px; background: var(--fig-border-strong); overflow: hidden; }
     .chart-bar > div { height: 100%; border-radius: 999px; }
+    .frame-video { cursor: pointer; }
 
     /* Official Figure AI Cover + Full-Page Visible Robot & Scene */
     #heroBanner {
@@ -179,7 +180,7 @@
             <span class="text-xs font-semibold uppercase tracking-tech fig-text">FIGURE AI × GABRIEL NOGUEIRA</span>
             <span class="hidden sm:inline-block px-2 py-0.5 text-[11px] mono uppercase border fig-border fig-muted">UNIDADE SP</span>
           </div>
-          <p class="text-xs fig-muted">Operador de Dados (Helix Data Creator) • Unidade São Paulo • 09/12/2026</p>
+          <p class="text-xs fig-muted">Operador de Dados (Helix Data Creator) • Unidade São Paulo • Dashboard de negócios</p>
         </div>
       </div>
 
@@ -311,10 +312,10 @@
       <div class="fig-card p-5 space-y-4">
         <div class="flex items-center justify-between flex-wrap gap-2">
           <div>
-            <h3 class="text-sm font-semibold fig-text">Como funciona na prática — do meu turno até o robô</h3>
+            <h3 class="text-sm font-semibold fig-text">Como funciona na prática — da coleta até o robô</h3>
             <p class="text-xs fig-muted mt-0.5">O caminho simples de como cada tarefa gravada em São Paulo ensina o Figure 03.</p>
           </div>
-          <span class="px-2.5 py-1 text-[11px] mono rag-green-bg">ONDE EU ATUO: PASSOS 1 E 2</span>
+          <span class="px-2.5 py-1 text-[11px] mono rag-green-bg">ONDE A OPERAÇÃO ATUA: PASSOS 1 E 2</span>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
@@ -322,13 +323,13 @@
             <div class="text-[11px] mono fig-muted">PASSO 01</div>
             <div class="text-sm font-semibold fig-text">Visto o equipamento</div>
             <p class="text-xs fig-muted leading-relaxed">
-              Uso câmeras, headset e sensores de movimento que gravam em primeira pessoa exatamente o que vejo e faço com as mãos.
+              Câmeras, headset e sensores de movimento gravam em primeira pessoa exatamente o que as mãos fazem.
             </p>
           </div>
 
           <div class="fig-card-2 p-4 space-y-1.5 border-l-2" style="border-left-color: #10b981;">
-            <div class="text-[11px] mono text-emerald-500">PASSO 02 • MEU FOCO EM SP</div>
-            <div class="text-sm font-semibold fig-text">Faço a tarefa no padrão</div>
+            <div class="text-[11px] mono text-emerald-500">PASSO 02 • COLETA EM SP</div>
+            <div class="text-sm font-semibold fig-text">A tarefa no padrão</div>
             <p class="text-xs fig-muted leading-relaxed">
               Executo atividades reais do dia a dia (organizar ambientes, manusear objetos e rotinas domésticas) seguindo o roteiro à risca, sem improviso.
             </p>
@@ -357,6 +358,50 @@
     <!-- TAB 2: EVOLUÇÃO HARDWARE & IA (FIGURE 01→04 & HELIX→02)          -->
     <!-- =================================================================== -->
     <section id="tab-evolution" class="tab-panel hidden space-y-6">
+
+      <!-- Vídeos oficiais em frames -->
+      <div class="fig-card p-5 space-y-4">
+        <div>
+          <h2 class="text-xs font-semibold uppercase tracking-tech fig-muted">VÍDEOS OFICIAIS • FIGURE.AI</h2>
+          <p class="text-lg font-bold font-display fig-text mt-0.5">O robô em movimento</p>
+          <p class="text-xs fig-muted leading-relaxed mt-1">Vídeos oficiais do site da Figure — toque no vídeo ou no botão para pausar ou reproduzir.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="fig-card-2 overflow-hidden">
+            <div class="flex items-center gap-2 px-3 py-2 border-b fig-border">
+              <span class="w-2.5 h-2.5 rounded-full shrink-0" style="background: #ff5f57;"></span>
+              <span class="w-2.5 h-2.5 rounded-full shrink-0" style="background: #febc2e;"></span>
+              <span class="w-2.5 h-2.5 rounded-full shrink-0" style="background: #28c840;"></span>
+              <span class="mono text-[11px] fig-muted truncate">figure.ai/helix — Helix 02</span>
+            </div>
+            <div class="relative">
+              <video class="frame-video w-full aspect-video object-cover" muted loop playsinline preload="metadata" autoplay src="https://videos.ctfassets.net/qx5k8y1u9drj/6mi5N7QDa3phn1j0OA3tR7/66482b72539e65a9e97c476fd342a43b/helix-02.mp4"></video>
+              <button type="button" class="frame-play-btn absolute top-3 right-3 z-10 w-9 h-9 rounded-full flex items-center justify-center text-xs cursor-pointer" style="background: rgba(10,10,12,0.55); color: #f2f2f5; border: 1px solid rgba(255,255,255,0.35);" aria-label="Reproduzir vídeo">▶</button>
+            </div>
+            <div class="p-3">
+              <div class="text-sm font-semibold fig-text">Helix 02 — o cérebro do Figure 03</div>
+              <div class="text-xs fig-muted leading-relaxed mt-0.5">Sistema neural de corpo inteiro, com S0 a 1 kHz e mais de 1.000h de dados de movimento humano.</div>
+            </div>
+          </div>
+          <div class="fig-card-2 overflow-hidden">
+            <div class="flex items-center gap-2 px-3 py-2 border-b fig-border">
+              <span class="w-2.5 h-2.5 rounded-full shrink-0" style="background: #ff5f57;"></span>
+              <span class="w-2.5 h-2.5 rounded-full shrink-0" style="background: #febc2e;"></span>
+              <span class="w-2.5 h-2.5 rounded-full shrink-0" style="background: #28c840;"></span>
+              <span class="mono text-[11px] fig-muted truncate">figure.ai — Figure 03</span>
+            </div>
+            <div class="relative">
+              <video class="frame-video w-full aspect-video object-cover" muted loop playsinline preload="metadata" autoplay src="https://videos.ctfassets.net/qx5k8y1u9drj/2fyl7BnOtv5uyHkmWmnrQv/f9d9a70af813f0099d4a649b6748ec1a/homepage-01.mp4"></video>
+              <button type="button" class="frame-play-btn absolute top-3 right-3 z-10 w-9 h-9 rounded-full flex items-center justify-center text-xs cursor-pointer" style="background: rgba(10,10,12,0.55); color: #f2f2f5; border: 1px solid rgba(255,255,255,0.35);" aria-label="Reproduzir vídeo">▶</button>
+            </div>
+            <div class="p-3">
+              <div class="text-sm font-semibold fig-text">Figure 03 em ação</div>
+              <div class="text-xs fig-muted leading-relaxed mt-0.5">Robô humanoide de propósito geral para o dia a dia — 5'8", 61 kg, 20 kg de carga, 5h de autonomia.</div>
+            </div>
+          </div>
+        </div>
+        <p class="text-[11px] fig-subtle">Fonte: figure.ai — vídeos oficiais do site.</p>
+      </div>
 
       <!-- Interactive Figure Generation Selector -->
       <div class="fig-card p-5 space-y-4">
@@ -609,10 +654,10 @@
         <div class="overflow-x-auto">
           <table class="fig-table">
             <thead>
-              <tr><th>Período</th><th>Meta</th><th>Como vou medir</th></tr>
+              <tr><th>Período</th><th>Meta</th><th>Como medir</th></tr>
             </thead>
             <tbody>
-              <tr><td class="fig-text font-semibold">30 dias</td><td class="fig-muted">Dominar protocolo e SOP, calibrar sensores, primeiras coletas validadas</td><td class="fig-muted">Checklist de protocolo + tomadas validadas</td></tr>
+              <tr><td class="fig-text font-semibold">30 dias</td><td class="fig-muted">Domínio do protocolo e SOP, calibração de sensores, primeiras coletas validadas</td><td class="fig-muted">Checklist de protocolo + tomadas validadas</td></tr>
               <tr><td class="fig-text font-semibold">60 dias</td><td class="fig-muted">Constância de qualidade turno a turno, anomalias reportadas no ato</td><td class="fig-muted">Registro de anomalias + tomadas dentro do SOP</td></tr>
               <tr><td class="fig-text font-semibold">90 dias</td><td class="fig-muted">Referência de qualidade no posto e análise da operação em Power BI e SQL</td><td class="fig-muted">Dashboard de qualidade da coleta</td></tr>
             </tbody>
@@ -645,7 +690,7 @@
               <span class="mono text-xs font-bold fig-text">02 • QUALIDADE &gt; QUANTIDADE</span>
             </div>
             <p class="text-xs fig-muted leading-relaxed">
-              Dado de treino só gera robô bom se for limpo e repetível. Manter padrão do início ao fim do turno e registrar o que foi feito — se sair fora do padrão, <strong class="fig-text">aviso em vez de empurrar.</strong>
+              Dado de treino só gera robô bom se for limpo e repetível. Manter padrão do início ao fim do turno e registrar o que foi feito — se sair fora do padrão, <strong class="fig-text">a tomada é sinalizada em vez de enviada.</strong>
             </p>
           </div>
 
@@ -654,7 +699,7 @@
               <span class="mono text-xs font-bold fig-text">03 • FALHOU? PARO E AVISO</span>
             </div>
             <p class="text-xs fig-muted leading-relaxed">
-              Sensor estranho, desconforto no traje ou falha de hardware: paro, não tento consertar sozinho, aciono o coordenador e registro. <strong class="fig-text">Falha registrada vale mais que dado corrompido.</strong>
+              Sensor estranho, desconforto no traje ou falha de hardware: a coleta para, o coordenador é acionado e a falha é registrada. <strong class="fig-text">Falha registrada vale mais que dado corrompido.</strong>
             </p>
           </div>
 
@@ -663,7 +708,7 @@
               <span class="mono text-xs font-bold fig-text">04 • TURNO COMO REGRA</span>
             </div>
             <p class="text-xs fig-muted leading-relaxed">
-              Pontualidade absoluta, sono regulado e <strong class="fig-text">moto própria: Grajaú–Brooklin em ~40 min</strong>, sem depender de transporte público. Disponível para ambos os turnos (preferência manhã <strong class="fig-text">05h30–14h30</strong> pela volta com luz do dia).
+              Operação em turnos <strong class="fig-text">05h30–14h30</strong> e <strong class="fig-text">14h15–23h15</strong>, 5x2, 100% presencial no Brooklin. Pontualidade e rotina regulada como regra do posto.
             </p>
           </div>
 
@@ -678,39 +723,39 @@
 
           <div class="fig-card-2 p-4 space-y-2 border-l-2" style="border-left-color: #10b981;">
             <div class="flex items-center justify-between">
-              <span class="mono text-xs font-bold text-emerald-500">06 • O QUE EU TRAGO DE VERDADE</span>
+              <span class="mono text-xs font-bold text-emerald-500">06 • PERFIL DO OPERADOR</span>
             </div>
             <p class="text-xs fig-muted leading-relaxed">
-              Vistoria com protocolo: na Évora, um carro só era aprovado se a vistoria seguisse as condições da seguradora à risca. Trago disciplina de rotina (Zaion, Évora, Youse), <strong class="fig-text">ADS em andamento</strong>, base em <strong class="fig-text">Power BI, SQL e Python</strong>, além de <strong class="fig-text">ser proativo e aprender rápido — pego as coisas muito rápido</strong> e ter forte curiosidade técnica e vontade real de aprender na prática dentro da operação para evoluir a <strong class="fig-text">Senior Creator</strong>.
+              Vistoria com protocolo: na Évora, um carro só era aprovado se a vistoria seguisse as condições da seguradora à risca. Disciplina de rotina de seguros (Zaion, Évora, Youse), <strong class="fig-text">ADS em andamento</strong>, base em <strong class="fig-text">Power BI, SQL e Python</strong> e entendimento real do princípio "garbage in, garbage out" — o perfil que a operação precisa na ponta.
             </p>
           </div>
         </div>
       </div>
 
-      <!-- Case STAR + Bridge Matrix -->
+      <!-- Case + Skills Matrix -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
 
-        <!-- Real STAR Case -->
+        <!-- Case: rigor de processo -->
         <div class="fig-card p-5 lg:col-span-6 space-y-3.5">
           <div class="flex items-center justify-between">
-            <h3 class="text-xs font-semibold uppercase tracking-tech fig-text">CASE STAR REAL — RIGOR DE PROCESSO &amp; LIMITES</h3>
+            <h3 class="text-xs font-semibold uppercase tracking-tech fig-text">CASE — RIGOR DE PROCESSO &amp; LIMITES</h3>
             <span class="text-[11px] mono fig-muted">Corretora de Seguros</span>
           </div>
           <div class="space-y-2.5 text-xs">
             <div class="fig-card-2 p-3">
-              <span class="mono font-bold fig-text">S — SITUAÇÃO:</span>
+              <span class="mono font-bold fig-text">SITUAÇÃO:</span>
               <span class="fig-muted"> Taxista comprando carro pelo programa Move Brasil (FIPE R$ 130 mil / R$ 90 mil com desconto) estava indeciso pelo custo, mas deixava o carro dormindo na rua (apenas 1 vaga no prédio).</span>
             </div>
             <div class="fig-card-2 p-3">
-              <span class="mono font-bold fig-text">T — TAREFA:</span>
+              <span class="mono font-bold fig-text">DESAFIO:</span>
               <span class="fig-muted"> Fazer uma <strong class="fig-text">coleta de dados precisa</strong> do perfil de uso do veículo e aplicar rigorosamente as <strong class="fig-text">condições gerais da seguradora</strong>, garantindo cobertura exata sem falhas ou omissões.</span>
             </div>
             <div class="fig-card-2 p-3">
-              <span class="mono font-bold fig-text">A — AÇÃO:</span>
-              <span class="fig-muted"> Coletei e validei cada dado real (uso diário, pernoite na rua, perfil) cruzando ponto a ponto com as <strong class="fig-text">condições gerais</strong> até o cliente fechar com segurança. Quando o carro foi roubado 20–30 dias depois, segui o protocolo inicial e <strong class="fig-text">respeitei o limite de escopo</strong>, acionando o especialista de sinistros sem improvisar.</span>
+              <span class="mono font-bold fig-text">AÇÃO:</span>
+              <span class="fig-muted"> Cada dado real foi coletado e validado (uso diário, pernoite na rua, perfil) cruzando ponto a ponto com as <strong class="fig-text">condições gerais</strong> até o cliente fechar com segurança. Quando o carro foi roubado 20–30 dias depois, o protocolo inicial foi seguido e o <strong class="fig-text">limite de escopo respeitado</strong>, acionando o especialista de sinistros sem improvisar.</span>
             </div>
             <div class="fig-card-2 p-3 border-l-2" style="border-left-color: #10b981;">
-              <span class="mono font-bold text-emerald-500">R — RESULTADO &amp; APRENDIZADO:</span>
+              <span class="mono font-bold text-emerald-500">RESULTADO:</span>
               <span class="fig-muted"> Graças à <strong class="fig-text">coleta de dados correta dentro das condições gerais</strong>, evitou prejuízo de mais de <strong class="fig-text">R$ 90 mil</strong>: o cliente recebeu a indenização integral, comprou carro novo e voltou para fechar novo seguro. <strong class="fig-text">Conexão com Figure AI:</strong> dados coletados com rigor dentro das regras evitam prejuízos e garantem que o objetivo final (o robô aprender certo) seja alcançado.</span>
             </div>
           </div>
@@ -718,7 +763,7 @@
 
         <!-- Transferable Skills & Tech Stack + GitHub -->
         <div class="fig-card p-5 lg:col-span-6 space-y-4">
-          <h3 class="text-xs font-semibold uppercase tracking-tech fig-text">PONTE DE COMPETÊNCIAS → HELIX DATA CREATOR</h3>
+          <h3 class="text-xs font-semibold uppercase tracking-tech fig-text">COMPETÊNCIAS → OPERAÇÃO DE DADOS</h3>
 
           <div class="space-y-2.5 text-xs">
             <div class="fig-card-2 p-3 flex items-start gap-3">
@@ -731,7 +776,7 @@
             <div class="fig-card-2 p-3 flex items-start gap-3">
               <span class="mono font-bold fig-text shrink-0 w-24">AUTONOMIA</span>
               <p class="fig-muted">
-                Na Évora, <strong class="fig-text">sem supervisão presencial</strong>: ia de moto às concessionárias dos grupos SP Japan (Honda, BYD), Dealer (Citroën, Peugeot) e Caoa para vistoria, apólice e proposta, mantendo entregas exatas e apoiando colegas remotamente em dúvidas técnicas.
+                Na Évora, <strong class="fig-text">sem supervisão presencial</strong> em concessionárias dos grupos SP Japan (Honda, BYD), Dealer (Citroën, Peugeot) e Caoa para vistoria, apólice e proposta, mantendo entregas exatas e apoiando colegas remotamente em dúvidas técnicas.
               </p>
             </div>
 
@@ -782,7 +827,7 @@
         <div>
           <h2 class="text-xs font-semibold uppercase tracking-tech fig-muted">ANÁLISE DE DADOS &amp; VALOR</h2>
           <p class="text-lg font-bold font-display fig-text mt-0.5">O dado é o produto</p>
-          <p class="text-xs fig-muted leading-relaxed mt-1">O Helix só é tão bom quanto os dados que o treinam. Meu trabalho é garantir que o dado chegue limpo — e medir isso como analista: volume, validade e retrabalho, em Power BI, SQL e Python.</p>
+          <p class="text-xs fig-muted leading-relaxed mt-1">O Helix só é tão bom quanto os dados que o treinam. O trabalho da operação é garantir que o dado chegue limpo — e medir isso: volume, validade e retrabalho, em Power BI, SQL e Python.</p>
         </div>
       </div>
 
@@ -806,7 +851,7 @@
             </tbody>
           </table>
         </div>
-        <p class="text-[11px] fig-subtle">A prova, na minha experiência: dado coletado errado em seguros gerou prejuízo de mais de R$ 90 mil — o mesmo rigor que evita prejuízo lá evita dado corrompido aqui.</p>
+        <p class="text-[11px] fig-subtle">Case: dado coletado sem rigor em seguros gerou prejuízo de mais de R$ 90 mil — o mesmo rigor que evita prejuízo lá evita dado corrompido aqui.</p>
       </div>
 
       <!-- Gráfico: Helix 2.5 zero-shot -->
@@ -846,7 +891,7 @@
       <!-- O que vou medir -->
       <div class="fig-card p-5 space-y-4">
         <div>
-          <h2 class="text-xs font-semibold uppercase tracking-tech fig-muted">O QUE VOU MEDIR NA OPERAÇÃO</h2>
+          <h2 class="text-xs font-semibold uppercase tracking-tech fig-muted">MÉTRICAS DA OPERAÇÃO</h2>
           <p class="text-lg font-bold font-display fig-text mt-0.5">Análise de dados aplicada à coleta</p>
         </div>
         <div class="overflow-x-auto">
@@ -862,7 +907,7 @@
             </tbody>
           </table>
         </div>
-        <p class="text-[11px] fig-subtle">Quadro de medição que vou montar na operação — sem números inventados: os valores chegam com as primeiras coletas.</p>
+        <p class="text-[11px] fig-subtle">Quadro de medição da operação — sem números inventados: os valores chegam com as primeiras coletas.</p>
       </div>
 
     </section>
@@ -870,7 +915,7 @@
   </main>
 
   <footer class="max-w-7xl mx-auto px-4 sm:px-6 py-5 border-t fig-border flex flex-wrap justify-between gap-2 text-[11px] mono fig-subtle">
-    <span>FIGURE AI • HELIX DATA CREATOR PRESENTATION DASHBOARD • GABRIEL NOGUEIRA</span>
+    <span>FIGURE AI • HELIX DATA CREATOR — BUSINESS DASHBOARD • GABRIEL NOGUEIRA</span>
     <span>CONTATO: <a href="https://www.linkedin.com/in/gabriel-nogueira33/" target="_blank" class="underline">linkedin.com/in/gabriel-nogueira33</a> • <a href="mailto:gabriel.nogueira.oliver@gmail.com" class="underline">gabriel.nogueira.oliver@gmail.com</a></span>     <span>FONTES: FIGURE.AI • FIGURE.AI/HELIX • FIGURE.AI/INDEX-APP</span>
   </footer>
 
@@ -924,6 +969,35 @@
       btn.addEventListener('click', function (e) { e.stopPropagation(); toggle(); });
       sync();
     })();
+
+    // --- FRAME VIDEOS: tap to play/pause (same pattern as the hero video) ---
+    document.querySelectorAll('.frame-video').forEach(function (v) {
+      var wrap = v.closest('.relative');
+      var btn = wrap ? wrap.querySelector('.frame-play-btn') : null;
+      function sync() {
+        if (btn) {
+          btn.textContent = v.paused ? '▶' : '❚❚';
+          btn.setAttribute('aria-label', v.paused ? 'Reproduzir vídeo' : 'Pausar vídeo');
+        }
+      }
+      function toggle() {
+        if (v.paused) {
+          v.muted = true;
+          var p = v.play();
+          if (p && p.catch) p.catch(function () {});
+        } else {
+          v.pause();
+        }
+      }
+      v.muted = true;
+      var ap = v.play();
+      if (ap && ap.catch) ap.catch(function () { sync(); });
+      v.addEventListener('play', sync);
+      v.addEventListener('pause', sync);
+      v.addEventListener('click', toggle);
+      if (btn) btn.addEventListener('click', function (e) { e.stopPropagation(); toggle(); });
+      sync();
+    });
 
 
 
