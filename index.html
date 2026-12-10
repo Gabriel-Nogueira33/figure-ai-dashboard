@@ -115,6 +115,13 @@
     .rag-green-bg { background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.35); color: #10b981; }
 
     .bar-fill { transition: width 0.55s cubic-bezier(0.22, 1, 0.36, 1); }
+    .fig-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .fig-table th, .fig-table td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--fig-border); vertical-align: top; line-height: 1.45; }
+    .fig-table th { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--fig-muted); background-color: var(--fig-surface-2); }
+    .fig-table tr:last-child td { border-bottom: none; }
+    .fig-table td.num, .fig-table th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .chart-bar { height: 10px; border-radius: 999px; background: var(--fig-border-strong); overflow: hidden; }
+    .chart-bar > div { height: 100%; border-radius: 999px; }
 
     /* Official Figure AI Cover + Full-Page Visible Robot & Scene */
     #heroBanner {
@@ -193,10 +200,10 @@
         02. Robôs &amp; Helix
       </button>
       <button onclick="switchTab('plan')" data-tab="plan" class="tab-btn px-3.5 py-2.5 text-xs font-semibold tracking-wide whitespace-nowrap cursor-pointer">
-        03. Plano &amp; Perfil
+        03. Negócio &amp; Operação
       </button>
       <button onclick="switchTab('why')" data-tab="why" class="tab-btn px-3.5 py-2.5 text-xs font-semibold tracking-wide whitespace-nowrap cursor-pointer">
-        04. Por que eu mereço?
+        04. Análise de Dados &amp; Valor
       </button>
     </nav>
   </header>
@@ -497,18 +504,130 @@
     </section>
 
     <!-- =================================================================== -->
-    <!-- TAB 3: PLANO DE AÇÃO & PERFIL GABRIEL                       -->
+    <!-- TAB 3: NEGÓCIO & OPERAÇÃO                       -->
     <!-- =================================================================== -->
     <section id="tab-plan" class="tab-panel hidden space-y-6">
+
+      <!-- Cadeia de valor: do dado ao robô -->
+      <div class="fig-card p-5 space-y-4">
+        <div>
+          <h2 class="text-xs font-semibold uppercase tracking-tech fig-muted">CADEIA DE VALOR DO DADO</h2>
+          <p class="text-lg font-bold font-display fig-text mt-0.5">Do dado ao robô em escala</p>
+          <p class="text-xs fig-muted leading-relaxed mt-1">Cada etapa da operação existe para transformar movimento humano em robô que trabalha. O dado limpo é o insumo — sem ele, nada do resto acontece.</p>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3">
+          <div class="fig-card-2 p-4 space-y-1">
+            <div class="mono text-[11px] font-bold fig-subtle">01 • COLETA</div>
+            <div class="text-xl font-bold font-display fig-text">28,5M</div>
+            <div class="text-xs fig-muted leading-relaxed">vídeos enviados no Index — movimento humano em 1ª pessoa</div>
+          </div>
+          <div class="fig-card-2 p-4 space-y-1">
+            <div class="mono text-[11px] font-bold fig-subtle">02 • LIMPEZA</div>
+            <div class="text-xl font-bold font-display fig-text">SOP</div>
+            <div class="text-xs fig-muted leading-relaxed">só entra no treino o que passou no protocolo — dado fora do padrão não contamina o modelo</div>
+          </div>
+          <div class="fig-card-2 p-4 space-y-1">
+            <div class="mono text-[11px] font-bold fig-subtle">03 • TREINO</div>
+            <div class="text-xl font-bold font-display fig-text">1.000h+</div>
+            <div class="text-xs fig-muted leading-relaxed">de dados de movimento humano treinando o Helix 02</div>
+          </div>
+          <div class="fig-card-2 p-4 space-y-1">
+            <div class="mono text-[11px] font-bold fig-subtle">04 • CAMPO</div>
+            <div class="text-xl font-bold font-display fig-text">30.000+</div>
+            <div class="text-xs fig-muted leading-relaxed">X3 montados pelo Figure 02 na BMW, em 1.250h+ de operação</div>
+          </div>
+          <div class="fig-card-2 p-4 space-y-1">
+            <div class="mono text-[11px] font-bold fig-subtle">05 • ESCALA</div>
+            <div class="text-xl font-bold font-display fig-text">12.000/ano</div>
+            <div class="text-xs fig-muted leading-relaxed">capacidade da fábrica BotQ — de 1 robô/dia para 1 robô/hora</div>
+          </div>
+        </div>
+        <p class="text-[11px] fig-subtle">Fonte: figure.ai — Index, Helix 02, Figure 02 na BMW e BotQ.</p>
+      </div>
+
+      <!-- Tabela: cadeia de valor -->
+      <div class="fig-card p-5 space-y-4">
+        <div>
+          <h2 class="text-xs font-semibold uppercase tracking-tech fig-muted">TABELA • A CADEIA DE VALOR</h2>
+          <p class="text-lg font-bold font-display fig-text mt-0.5">Onde o dado vira negócio</p>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="fig-table">
+            <thead>
+              <tr><th>Etapa</th><th>O que acontece</th><th>Referência oficial</th><th>Valor para o negócio</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="fig-text font-semibold">Coleta</td><td class="fig-muted">Movimento humano capturado em 1ª pessoa, no Index e na operação</td><td class="fig-text font-semibold">28,5M vídeos</td><td class="fig-muted">Matéria-prima do treino — escala de dados reais</td></tr>
+              <tr><td class="fig-text font-semibold">Limpeza</td><td class="fig-muted">Validação pelo protocolo: só o dado dentro do SOP segue</td><td class="fig-text font-semibold">SOP da operação</td><td class="fig-muted">Evita treinar o modelo com erro</td></tr>
+              <tr><td class="fig-text font-semibold">Treino</td><td class="fig-muted">Helix aprende com teleoperação e movimento humano</td><td class="fig-text font-semibold">500h teleop + 1.000h+ movimento</td><td class="fig-muted">Modelo mais hábil, menos retrabalho</td></tr>
+              <tr><td class="fig-text font-semibold">Campo</td><td class="fig-muted">Figure 02 e 03 operando em fábricas e no dia a dia</td><td class="fig-text font-semibold">350+ entregues</td><td class="fig-muted">Prova de que o dado virou produto</td></tr>
+              <tr><td class="fig-text font-semibold">Escala</td><td class="fig-muted">BotQ produz humanoides em linha, como carros</td><td class="fig-text font-semibold">12.000/ano</td><td class="fig-muted">Meta de 100.000 robôs em 4 anos</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-[11px] fig-subtle">Fonte: figure.ai — dados oficiais do site. Números do Index ao vivo em 09/12/2026.</p>
+      </div>
+
+      <!-- Gráfico: crescimento do Index -->
+      <div class="fig-card p-5 space-y-4">
+        <div>
+          <h2 class="text-xs font-semibold uppercase tracking-tech fig-muted">GRÁFICO • O INDEX CRESCEU</h2>
+          <p class="text-lg font-bold font-display fig-text mt-0.5">Lançamento × hoje — figure.ai/index-app</p>
+        </div>
+        <div class="space-y-5">
+          <div class="space-y-2">
+            <div class="flex justify-between text-xs"><span class="fig-text font-semibold">Downloads do app</span><span class="fig-muted">264 mil → <strong class="fig-text">1M</strong></span></div>
+            <div class="space-y-1.5">
+              <div class="flex items-center gap-2"><span class="mono text-[10px] fig-subtle w-16 shrink-0">LANÇAMENTO</span><div class="chart-bar flex-1"><div style="width: 26%; background: #787890;"></div></div><span class="mono text-[11px] fig-muted w-16 text-right">264 mil</span></div>
+              <div class="flex items-center gap-2"><span class="mono text-[10px] fig-subtle w-16 shrink-0">HOJE</span><div class="chart-bar flex-1"><div style="width: 100%; background: #10b981;"></div></div><span class="mono text-[11px] fig-text font-semibold w-16 text-right">1M</span></div>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <div class="flex justify-between text-xs"><span class="fig-text font-semibold">Vídeos enviados</span><span class="fig-muted">16M → <strong class="fig-text">28,5M</strong></span></div>
+            <div class="space-y-1.5">
+              <div class="flex items-center gap-2"><span class="mono text-[10px] fig-subtle w-16 shrink-0">LANÇAMENTO</span><div class="chart-bar flex-1"><div style="width: 56%; background: #787890;"></div></div><span class="mono text-[11px] fig-muted w-16 text-right">16M</span></div>
+              <div class="flex items-center gap-2"><span class="mono text-[10px] fig-subtle w-16 shrink-0">HOJE</span><div class="chart-bar flex-1"><div style="width: 100%; background: #10b981;"></div></div><span class="mono text-[11px] fig-text font-semibold w-16 text-right">28,5M</span></div>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <div class="flex justify-between text-xs"><span class="fig-text font-semibold">Pago aos criadores</span><span class="fig-muted">US$ 15 mi → <strong class="fig-text">US$ 35 mi</strong></span></div>
+            <div class="space-y-1.5">
+              <div class="flex items-center gap-2"><span class="mono text-[10px] fig-subtle w-16 shrink-0">LANÇAMENTO</span><div class="chart-bar flex-1"><div style="width: 43%; background: #787890;"></div></div><span class="mono text-[11px] fig-muted w-16 text-right">US$ 15 mi</span></div>
+              <div class="flex items-center gap-2"><span class="mono text-[10px] fig-subtle w-16 shrink-0">HOJE</span><div class="chart-bar flex-1"><div style="width: 100%; background: #10b981;"></div></div><span class="mono text-[11px] fig-text font-semibold w-16 text-right">US$ 35 mi</span></div>
+            </div>
+          </div>
+        </div>
+        <p class="text-[11px] fig-subtle">Fonte: figure.ai — artigo de lançamento do Index × página ao vivo do Index (09/12/2026).</p>
+      </div>
+
+      <!-- Tabela: plano 30/60/90 -->
+      <div class="fig-card p-5 space-y-4">
+        <div>
+          <h2 class="text-xs font-semibold uppercase tracking-tech fig-muted">TABELA • PLANO 30 / 60 / 90 DIAS</h2>
+          <p class="text-lg font-bold font-display fig-text mt-0.5">Metas de negócio nos primeiros 90 dias</p>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="fig-table">
+            <thead>
+              <tr><th>Período</th><th>Meta</th><th>Como vou medir</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="fig-text font-semibold">30 dias</td><td class="fig-muted">Dominar protocolo e SOP, calibrar sensores, primeiras coletas validadas</td><td class="fig-muted">Checklist de protocolo + tomadas validadas</td></tr>
+              <tr><td class="fig-text font-semibold">60 dias</td><td class="fig-muted">Constância de qualidade turno a turno, anomalias reportadas no ato</td><td class="fig-muted">Registro de anomalias + tomadas dentro do SOP</td></tr>
+              <tr><td class="fig-text font-semibold">90 dias</td><td class="fig-muted">Referência de qualidade no posto e análise da operação em Power BI e SQL</td><td class="fig-muted">Dashboard de qualidade da coleta</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
 
       <!-- 6-Step Action Plan -->
       <div class="fig-card p-5 space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div>
-            <h2 class="text-xs font-semibold uppercase tracking-tech fig-muted">PLANO DE AÇÃO</h2>
-            <p class="text-lg font-bold font-display fig-text mt-0.5">Abordagem como Operador de Dados</p>
+            <h2 class="text-xs font-semibold uppercase tracking-tech fig-muted">NEGÓCIO &amp; OPERAÇÃO</h2>
+            <p class="text-lg font-bold font-display fig-text mt-0.5">Do dado ao robô em escala</p>
           </div>
-          <span class="px-2.5 py-1 text-[11px] mono fig-card-2 fig-muted">6 PILARES DE EXECUÇÃO</span>
+          <span class="px-2.5 py-1 text-[11px] mono fig-card-2 fig-muted">6 REGRAS QUE PROTEGEM O NEGÓCIO</span>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
@@ -658,44 +777,92 @@
     <!-- =================================================================== -->
     <section id="tab-why" class="tab-panel hidden space-y-6">
 
-      <div class="fig-card p-6 sm:p-8 space-y-2 border-l-4" style="border-left-color: #10b981;">
-        <div class="inline-flex items-center gap-2 text-xs mono uppercase tracking-tech text-emerald-400">
-          <span class="w-1.5 h-1.5 bg-emerald-500 rounded-full"></span>
-          RISCO OPERACIONAL ZERO PARA O GESTOR
+      <!-- Análise de dados & valor -->
+      <div class="fig-card p-5 space-y-4">
+        <div>
+          <h2 class="text-xs font-semibold uppercase tracking-tech fig-muted">ANÁLISE DE DADOS &amp; VALOR</h2>
+          <p class="text-lg font-bold font-display fig-text mt-0.5">O dado é o produto</p>
+          <p class="text-xs fig-muted leading-relaxed mt-1">O Helix só é tão bom quanto os dados que o treinam. Meu trabalho é garantir que o dado chegue limpo — e medir isso como analista: volume, validade e retrabalho, em Power BI, SQL e Python.</p>
         </div>
-        <h2 class="text-2xl sm:text-3xl font-bold font-display fig-text leading-tight">
-          O que eu tiro das costas da coordenação desde o Dia 1
-        </h2>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <div class="fig-card p-5 space-y-2.5">
-          <div class="mono text-xs font-bold text-emerald-400">01 • ZERO CHOQUE DE REALIDADE</div>
-          <p class="text-xs sm:text-sm fig-muted leading-relaxed">
-            Não sou um dev perdido na operação física. Já trabalhei como estoquista (carga pesada), treino regularmente e cuido de rotina doméstica desde os 16 anos. Sei exatamente que o turno é em pé, repetitivo e exige paciência e tato com objetos frágeis.
-          </p>
+      <!-- Tabela: dado sujo x dado limpo -->
+      <div class="fig-card p-5 space-y-4">
+        <div>
+          <h2 class="text-xs font-semibold uppercase tracking-tech fig-muted">TABELA • DADO SUJO × DADO LIMPO</h2>
+          <p class="text-lg font-bold font-display fig-text mt-0.5">O que muda no treino do Helix</p>
         </div>
+        <div class="overflow-x-auto">
+          <table class="fig-table">
+            <thead>
+              <tr><th>Impacto</th><th>Dado sujo</th><th>Dado limpo</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="fig-text font-semibold">Treino do modelo</td><td class="fig-muted">Helix aprende o movimento errado</td><td class="fig-muted">Helix aprende o movimento certo, repetível</td></tr>
+              <tr><td class="fig-text font-semibold">Retrabalho</td><td class="fig-muted">Tomadas descartadas, coleta refeita</td><td class="fig-muted">Tomada aproveitada na primeira vez</td></tr>
+              <tr><td class="fig-text font-semibold">Tempo até o campo</td><td class="fig-muted">Mais ciclos de treino e correção</td><td class="fig-muted">Robô pronto para o campo mais rápido</td></tr>
+              <tr><td class="fig-text font-semibold">Confiança</td><td class="fig-muted">Falha em casa do cliente, sem supervisão</td><td class="fig-muted">Comportamento previsível e seguro</td></tr>
+              <tr><td class="fig-text font-semibold">Custo</td><td class="fig-muted">Hora de coleta e de treino desperdiçada</td><td class="fig-muted">Cada hora de coleta vira aprendizado</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-[11px] fig-subtle">A prova, na minha experiência: dado coletado errado em seguros gerou prejuízo de mais de R$ 90 mil — o mesmo rigor que evita prejuízo lá evita dado corrompido aqui.</p>
+      </div>
 
-        <div class="fig-card p-5 space-y-2.5">
-          <div class="mono text-xs font-bold text-emerald-400">02 • NÃO EMPURRO DADO SUJO</div>
-          <p class="text-xs sm:text-sm fig-muted leading-relaxed">
-            Em seguros (Zaion, Évora, Youse), aprendi que dado errado gera prejuízo de mais de R$ 90 mil. Eu não corto caminho para bater meta de volume: se o sensor falhar ou o movimento sair do SOP, paro na hora e reporto para não contaminar o treino do Helix.
-          </p>
+      <!-- Gráfico: Helix 2.5 zero-shot -->
+      <div class="fig-card p-5 space-y-4">
+        <div>
+          <h2 class="text-xs font-semibold uppercase tracking-tech fig-muted">GRÁFICO • HELIX 2.5 — GENERALIZAÇÃO</h2>
+          <p class="text-lg font-bold font-display fig-text mt-0.5">De 9% para 56% em casas nunca vistas</p>
+          <p class="text-xs fig-muted leading-relaxed mt-1">Zero-shot em 30 lares que o modelo nunca tinha visto: o salto veio de dados melhores — é exatamente o que a coleta limpa produz.</p>
         </div>
+        <div class="space-y-2">
+          <div class="flex items-center gap-2"><span class="mono text-[10px] fig-subtle w-16 shrink-0">ANTES</span><div class="chart-bar flex-1"><div style="width: 9%; background: #787890;"></div></div><span class="mono text-[11px] fig-muted w-12 text-right">9%</span></div>
+          <div class="flex items-center gap-2"><span class="mono text-[10px] fig-subtle w-16 shrink-0">DEPOIS</span><div class="chart-bar flex-1"><div style="width: 56%; background: #10b981;"></div></div><span class="mono text-[11px] fig-text font-semibold w-12 text-right">56%</span></div>
+        </div>
+        <p class="text-[11px] fig-subtle">Fonte: figure.ai — Helix 2.5.</p>
+      </div>
 
-        <div class="fig-card p-5 space-y-2.5">
-          <div class="mono text-xs font-bold text-emerald-400">03 • AUTONOMIA SEM COBRANÇA</div>
-          <p class="text-xs sm:text-sm fig-muted leading-relaxed">
-            Já atuei alocado sozinho dentro de concessionária, sem supervisão presencial, mantendo entregas exatas e apoiando colegas remotamente. Numa unidade em expansão em SP, entrego constância sem depender de microgerenciamento.
-          </p>
+      <!-- Tabela: Helix x Helix 02 -->
+      <div class="fig-card p-5 space-y-4">
+        <div>
+          <h2 class="text-xs font-semibold uppercase tracking-tech fig-muted">TABELA • HELIX × HELIX 02</h2>
+          <p class="text-lg font-bold font-display fig-text mt-0.5">A evolução dos modelos de IA da Figure</p>
         </div>
+        <div class="overflow-x-auto">
+          <table class="fig-table">
+            <thead>
+              <tr><th>Modelo</th><th class="num">S1</th><th class="num">S0</th><th>Dados de treino</th><th>Resultado</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="fig-text font-semibold">Helix</td><td class="num fig-muted">200 Hz</td><td class="num fig-muted">—</td><td class="fig-muted">~500h de teleoperação</td><td class="fig-muted">Sistema neural único, corpo inteiro direto dos pixels</td></tr>
+              <tr><td class="fig-text font-semibold">Helix 02</td><td class="num fig-muted">200 Hz</td><td class="num fig-muted">1 kHz</td><td class="fig-muted">1.000h+ de movimento humano</td><td class="fig-muted">Substitui 109.504 linhas de C++ no equilíbrio</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-[11px] fig-subtle">Fonte: figure.ai — Helix e Helix 02.</p>
+      </div>
 
-        <div class="fig-card p-5 space-y-2.5">
-          <div class="mono text-xs font-bold text-emerald-400">04 • TURNO E PÉ NO CHÃO</div>
-          <p class="text-xs sm:text-sm fig-muted leading-relaxed">
-            Disponibilidade total para a escala da unidade, com preferência prática pelo turno da manhã (05h30–14h30). Tenho moto própria — Grajaú → Brooklin em ~40 min — e posso começar imediatamente. Quero aprender o ofício por dentro, entregar consistência na ponta e conquistar espaço até Senior Creator.
-          </p>
+      <!-- O que vou medir -->
+      <div class="fig-card p-5 space-y-4">
+        <div>
+          <h2 class="text-xs font-semibold uppercase tracking-tech fig-muted">O QUE VOU MEDIR NA OPERAÇÃO</h2>
+          <p class="text-lg font-bold font-display fig-text mt-0.5">Análise de dados aplicada à coleta</p>
         </div>
+        <div class="overflow-x-auto">
+          <table class="fig-table">
+            <thead>
+              <tr><th>Métrica</th><th>O que mede</th><th>Ferramenta</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="fig-text font-semibold">Tomadas válidas</td><td class="fig-muted">Quantidade de coletas aprovadas dentro do SOP</td><td class="fig-muted">Power BI</td></tr>
+              <tr><td class="fig-text font-semibold">Taxa de dados válidos</td><td class="fig-muted">% de tomadas aproveitadas vs. descartadas</td><td class="fig-muted">SQL</td></tr>
+              <tr><td class="fig-text font-semibold">Anomalias registradas</td><td class="fig-muted">Sensores, falhas de hardware e desvios de protocolo</td><td class="fig-muted">Power BI</td></tr>
+              <tr><td class="fig-text font-semibold">Evolução da qualidade</td><td class="fig-muted">Tendência semanal da qualidade da coleta</td><td class="fig-muted">Python</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-[11px] fig-subtle">Quadro de medição que vou montar na operação — sem números inventados: os valores chegam com as primeiras coletas.</p>
       </div>
 
     </section>
